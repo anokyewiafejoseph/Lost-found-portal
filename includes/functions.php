@@ -1,15 +1,13 @@
 <?php
-// =================================================================
 // Helper Functions File (functions.php)
 // This file contains reusable PHP functions for input sanitization,
 // status badges formatting, statistics retrieval, and image upload.
-// =================================================================
 
 /*
   Sanitizes user input to prevent Cross-Site Scripting (XSS) attacks.
   htmlspecialchars() converts HTML tags into plain text representations.
-  Example: "<script>" becomes "&lt;script&gt;"
  */
+
 function sanitize_input($data) {
     $data = trim($data);             // Remove leading/trailing whitespaces
     $data = stripslashes($data);     // Remove backslashes
@@ -37,7 +35,7 @@ function get_type_badge($item_type) {
 }
 
 /**
- * Returns the canonical statuses accepted by the items table.
+ * Returns the statuses accepted by the items table.
  */
 function get_item_statuses() {
     return ['Open', 'Claimed', 'Returned'];

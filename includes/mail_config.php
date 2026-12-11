@@ -7,16 +7,16 @@ use PHPMailer\PHPMailer\Exception;
 
 require_once __DIR__ . '/../vendor/autoload.php';
 
-// SMTP credentials
+// ==== SMTP credentials from Mailjet account ====
 define('SMTP_HOST', 'in-v3.mailjet.com');
 define('SMTP_PORT', 587);
 
-// Replace these placeholders on your computer.
-// Never share your actual keys publicly.
+
+// SMTP name and password for Mailjet account
 define('SMTP_USERNAME', '');
 define('SMTP_PASSWORD', '');
 
-// Sender details
+// Sender details 
 define('MAIL_FROM_EMAIL', 'lostandfoundportal2027@gmail.com');
 define('MAIL_FROM_NAME', 'School Lost & Found Portal');
 
@@ -63,3 +63,5 @@ function sendOTPEmail($recipientEmail, $recipientName, $otp)
         return false;
     }
 }
+
+

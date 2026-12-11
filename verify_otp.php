@@ -1,11 +1,6 @@
 
 <?php
-// ============================================================
-// SCHOOL LOST & FOUND PORTAL
 // OTP Verification
-// File: verify_otp.php
-// ============================================================
-
 require_once 'includes/auth.php';
 
 // Ensure activation was started.
