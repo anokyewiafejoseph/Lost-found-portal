@@ -1,10 +1,6 @@
 
 <?php
-// ============================================================
-// SCHOOL LOST & FOUND PORTAL
-// Central Authentication System
-// Supports: Student, Staff and Administrator
-// ============================================================
+// Central Authentication System for all user roles in the School Lost & Found Portal
 
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/session.php';
@@ -17,6 +13,7 @@ require_once __DIR__ . '/session.php';
  * staff   = Staff ID
  * admin   = Administrator ID
  */
+
 function authenticate_user($conn, $identifier, $password, $role) {
 
     $allowed_roles = ['student', 'staff', 'admin'];
